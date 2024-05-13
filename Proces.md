@@ -14,3 +14,6 @@
 * Hoe beheer je nu de website en mag dat ook anders? (inlog gegevens vragen)
 * Wat wil je uitstralen?
 * Wat voor functies wil je in je website?
+
+## Voorbeeld websites
+- https://www.synthetictheatre.com/?utm_source=extension&utm_medium=click&utm_campaign=muzli
