@@ -15,5 +15,5 @@
 * Wat wil je uitstralen?
 * Wat voor functies wil je in je website?
 
-## Voorbeeld websites
+## Inspiratie
 - https://www.synthetictheatre.com/?utm_source=extension&utm_medium=click&utm_campaign=muzli
