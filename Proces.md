@@ -18,6 +18,7 @@
 ## Inspiratie
 - https://www.synthetictheatre.com/?utm_source=extension&utm_medium=click&utm_campaign=muzli
 - https://www.valverde.nl/
+- https://logosystem.co/?utm_source=extension&utm_medium=click&utm_campaign=muzli
 
 ## Eerste Gesprek Man met Hamer
 - notulist: Stephan
