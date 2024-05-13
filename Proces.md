@@ -20,6 +20,7 @@
 - https://www.valverde.nl/
 - https://logosystem.co/?utm_source=extension&utm_medium=click&utm_campaign=muzli
 - https://www.rezo-zero.com/
+- https://www.kopexpo.com/nl/standbouw/amsterdam
 
 ## Eerste Gesprek Man met Hamer
 - notulist: Stephan
