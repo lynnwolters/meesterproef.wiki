@@ -22,6 +22,7 @@
 - https://www.rezo-zero.com/
 - https://www.kopexpo.com/nl/standbouw/amsterdam
 - https://unsplash.com/
+- https://vrseat.vercel.app/
 
 ## Eerste Gesprek Man met Hamer
 - notulist: Stephan
