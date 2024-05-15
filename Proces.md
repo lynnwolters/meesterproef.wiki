@@ -34,3 +34,4 @@
 * Pagina om items te verkopen
 * Linkjes naar service aanraders (goede tegelzetter, schilder etc.)
 
+## Foto's atelier De Man Met De Hamer
