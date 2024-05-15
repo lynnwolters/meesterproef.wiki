@@ -35,3 +35,5 @@
 * Linkjes naar service aanraders (goede tegelzetter, schilder etc.)
 
 ## Foto's atelier De Man Met De Hamer
+
+![Home](https://github.com/lynnwolters/meesterproef/assets/47858242/c16c055a-0e89-42d9-a16f-2895c7ee3828)
