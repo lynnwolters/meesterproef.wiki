@@ -37,3 +37,5 @@
 ## Foto's atelier De Man Met De Hamer
 
 ![Home](https://github.com/lynnwolters/meesterproef/assets/47858242/c16c055a-0e89-42d9-a16f-2895c7ee3828)
+![Schetsen-Juriën](https://github.com/lynnwolters/meesterproef/assets/44436755/07fd960c-42e8-4803-8ba9-1c7d1a760ac4)
+
