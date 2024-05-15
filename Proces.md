@@ -15,14 +15,22 @@
 * Wat wil je uitstralen?
 * Wat voor functies wil je in je website?
 
-## Inspiratie
-- https://www.synthetictheatre.com/?utm_source=extension&utm_medium=click&utm_campaign=muzli
-- https://www.valverde.nl/
-- https://logosystem.co/?utm_source=extension&utm_medium=click&utm_campaign=muzli
-- https://www.rezo-zero.com/
-- https://www.kopexpo.com/nl/standbouw/amsterdam
-- https://unsplash.com/
-- https://vrseat.vercel.app/
+## Inspiratie (laten zien aan de opdrachtgever)
+* https://www.synthetictheatre.com/?utm_source=extension&utm_medium=click&utm_campaign=muzli
+* https://www.valverde.nl/
+* https://logosystem.co/?utm_source=extension&utm_medium=click&utm_campaign=muzli
+* https://www.rezo-zero.com/
+* https://www.kopexpo.com/nl/standbouw/amsterdam
+* https://unsplash.com/
+* https://vrseat.vercel.app/
 
-## Eerste Gesprek Man met Hamer
-- notulist: Stephan
+## Aantekeningen eerste gesprek opdrachtgever (dinsdag 14 mei)
+* Vaak ongrijpbaar wat hij doet en kan
+* Analoge uitstraling, persoonlijk, kwaliteit, digitale wereld werkt niet bij dit beroep
+* Foto: naam productie, ontwerper, fotograaf, jaar, titel
+* Hamburger menu: medewerkers, korte uitleg ontstaan, visie, basis informatie (trek op tijd aan de bel, offerte niet meer gratis, geen partij ertussen)
+* Niet veel tekst, beknopt
+* Analoge planning digitaal maken (idee)
+* Pagina om items te verkopen
+* Linkjes naar service aanraders (goede tegelzetter, schilder etc.)
+
