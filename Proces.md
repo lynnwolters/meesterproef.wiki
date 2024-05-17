@@ -39,3 +39,23 @@
 ![Home](https://github.com/lynnwolters/meesterproef/assets/47858242/c16c055a-0e89-42d9-a16f-2895c7ee3828)
 ![Schetsen-Juriën](https://github.com/lynnwolters/meesterproef/assets/44436755/07fd960c-42e8-4803-8ba9-1c7d1a760ac4)
 
+## Notities Feedback 17-5-2024
+- te cinema
+- kijk naar voorbeelden hoe theaters openen
+- zoek naar foto's van een kaal theater
+- Beetje dark vibe
+- Een persoon die op het podium staat en de website introduceert als je de website opent
+- trekkenwand
+- Meer het theatergevoel brengen
+- geen programma
+- Maarten heeft niet perse een favoriet decorstuk, specifieke decorstukken uitlichten is dus niet perse nodig
+
+- Presententator komt op podium, 
+- Misschien meer een monty python, cutouts van gezichten van bekende theater personaliteiten die de voorstelling voorstellen.
+- transition tussen menu's met trekkenwand (doek naar binnen, diepte geven met decorstukken, decorstukken schuiven naar binnen en buiten)
+- Meer dingen in het theater zelf doen?
+- Het gevoel van illusie terugbrengen, 3d parallax
+
+- Backstage gastje die rondloopt
+
+- Merchandising?
