@@ -1,6 +1,6 @@
 # Opdrachtgever
 
-De Man met de Hamer is een decorbouwbedrijf gevestigd in Diemen. Er is een herontwerp van hun website nodig die wij als Web Dev minor studenten mogen ontwerpen en bouwen.
+De Man met de Hamer is een decorbouwbedrijf gevestigd in Diemen. Er is een herontwerp van hun website nodig die wij als Web Dev minor studenten mogen ontwerpen en bouwen. Dat doen wij natuurlijk graag. De mannen met de hamers hebben allemaal een gezellige, open houding en zien eruit alsof het echte levensgenieters zijn.
 
 ![hamers](https://github.com/lynnwolters/meesterproef/assets/94062754/4b6d69dc-e8c3-47a6-a228-ceda9d748783)
 
