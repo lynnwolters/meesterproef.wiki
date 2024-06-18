@@ -9,7 +9,7 @@ Er is geprobeerd een theater na te bouwen in 3d door middel van three.js en 3d m
 
 ## CSS
 ### Theaterzaal
-
+Er zijn wat pure CSS testjes gedaan om een theaterzaal na te bootsen op een abstracte en realistische manier. Het werkte voor ons goed om hier in codepen wat digitale schetsjes van te maken om te zien wat wel en niet werkt.
 
 ![image](https://github.com/lynnwolters/meesterproef/assets/94062754/f6c6ded0-e9a3-4cda-bfe8-812b2f702e27)
 ![image](https://github.com/lynnwolters/meesterproef/assets/94062754/086f1fb8-22ec-47c0-963a-5617ac8a35e5)
