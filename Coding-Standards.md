@@ -49,5 +49,14 @@ Comments kunnen erg handig zijn om structuur toe te passen, maar ook om lastige 
 
 Voor gecompliceerde stukken code worden simpele kleine comments achtergelaten indien nodig.
 
+## Variabelen
+Alle stukken code die in een CSS variabele thuishoren, worden daar ook neergezet. Soms in de :root, soms ook bij het element of de kleinere scope waar deze thuis hoort. Alles om het herschrijven van code te minimaliseren en om elegante code te schrijven.
 
+```css
+:root {
+    --header-color: #ffffff70;
+    --form-shadow: .2em .2em .4em rgba(0, 75, 136, 0.842);
+    --shake: shake 0.2s ease-in-out 0s 2;
+}
+```
 
