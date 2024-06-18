@@ -16,4 +16,6 @@
 ## Techniek
 - [🧑🏼‍🎓 Coding Standards](https://github.com/lynnwolters/meesterproef/wiki/coding-standards)
 - [🎭 Experimenten](https://github.com/lynnwolters/meesterproef/wiki/experimenten)
+- [⚙️ CMS](https://github.com/lynnwolters/meesterproef/wiki/cms)
+
 - [📦 CSS 3D Transforms](https://github.com/lynnwolters/meesterproef/wiki/css-3d-transforms)
