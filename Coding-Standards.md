@@ -1,14 +1,16 @@
 # Coding Standards
 
-We hebben afspraken gemaakt over het schrijven van code voordat we zijn begonnen met het bouwen.
+Er zijn afspraken gemaakt over het schrijven van code voordat er is begonnen met het bouwen. Dit is een goed idee omdat er hierdoor makkelijker samengewerkt kan worden, hulp gevraagd kan worden. Ook ziet het er professioneler uit dan meerdere coding styles die door elkaar heen gaan.
 
-Zo gaan we bijvoorbeeld kebabcase toepassen en hebben we regels afgesproken over hoe we classes gaan benoemen. 
+Dingen die toegepast gaan worden zijn:
+- Kebabcase in CSS
+- CamelCase in JS
+- BEM methode om classes een naam te geven
+- Nesting alleen op states en pseudo-elementen.
+- Animaties direct onder het element waar het van op toepassing is.
 
-We gaan de BEM methode toepassen en gebruiken alleen nesting op states en pseudo-elementen.
-
-Animaties zetten we direct onder het element waar het van op toepassing is.
-
-Dit is de volgorde waarin de de CSS elementen gaan structureren:
+## CSS volgorde
+Dit is de volgorde waarop de CSS elementen gestructureerd moeten worden:
 - height/width
 - position
 - display
@@ -19,3 +21,33 @@ Dit is de volgorde waarin de de CSS elementen gaan structureren:
 - text/font properties
 - transition/animation
 - cursor/pointer
+
+## CSS Reset
+Voordat er code geschreven kan worden, moet er eerst een CSS reset gedaan worden als volgt:
+```css
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+```
+
+## Comments
+Comments kunnen erg handig zijn om structuur toe te passen, maar ook om lastige code uit te leggen. Voor structuur worden dit soort code blocks gebruikt:
+```css
+/*
+###############
+          GENERAL STYLING
+###############
+*/
+```
+
+Voor gecompliceerde stukken code worden simpele kleine comments achtergelaten indien nodig.
+
+
+
