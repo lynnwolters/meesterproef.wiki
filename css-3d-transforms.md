@@ -128,3 +128,5 @@ Hierna is het de bedoeling dat alle losse 'planes' gepositioneerd worden d.m.v. 
 }
 
 ```
+
+Hierna is er een kubus opgebouwd waar we de gebruiker in plaatsen, waardoor er een 3D omgeving wordt gesimuleerd in het platte medium dat CSS is.
