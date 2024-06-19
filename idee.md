@@ -38,6 +38,16 @@ Toen we Maarten een mix tussene 2D en 3D hoorden zeggen kwam deze plaat tot stan
 
 Vervolgens is het design wat meer uitgewerkt, de deur klapt dicht, de wanden transformeren naar een kamer en er schuift een truss met borden in (de portfolio items), het is de bedoeling dat als je scrollt dat dee borden dan een beetje heen en weer gaan en we hadden twee soorten scrolls ontworpen zodat Maarten kon kiezen.
 
+De kleuren werkte niet lekker met het logo en de branding van De Man met de Hamer. Ook daarvoor hadden we een paar nieuwe kleurenopties ontworpen:
+
+![Group 5](https://github.com/lynnwolters/meesterproef/assets/47858242/37fdc1f0-3385-4617-afb7-676e64e8822b)
+
+
+
+
+
+
+
 
 
 
