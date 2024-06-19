@@ -2,6 +2,8 @@
 
 Er is rekening gehouden met de toegankelijkheid van de website, zo is er een alt tekst op elke afbeelding te vinden en zijn er custom focus states ontworpen. Deze worden aangeroepen door gebruik van :focus-visible, waardoor de focus state pas zichtbaar wordt op het moment dat er met het toetsenbord wordt genavigeerd.
 
+Contrast
+
 
 <img width="364" alt="Scherm­afbeelding 2024-06-19 om 11 53 15" src="https://github.com/lynnwolters/meesterproef/assets/94062754/0131dd5d-dece-4855-95ac-802fbcb903c3">
 <img width="733" alt="Scherm­afbeelding 2024-06-19 om 11 53 26" src="https://github.com/lynnwolters/meesterproef/assets/94062754/7b208759-b585-4684-ae14-9a9ee2ae7bd2">
