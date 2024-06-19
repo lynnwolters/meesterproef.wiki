@@ -32,7 +32,7 @@ Om even uit de design blokkade te stappen zijn we bezig gegaan met het ontwerpen
 
 ![Frame 46](https://github.com/lynnwolters/meesterproef/assets/47858242/6e6af879-3094-46df-9ddb-731157050d1b)
 
-Toen we Maarten een mix tussene 2D en 3D hoorden zeggen kwam deze plaat tot stand. Een isometrisch perspectief waarin een deur en uithangbord naar het theater te zien is. 
+Toen we Maarten een mix tussen 2D en 3D hoorden zeggen kwam deze plaat tot stand. Een isometrisch perspectief waarin een deur en uithangbord naar het theater te zien is. 
 
 ![design-3](https://github.com/lynnwolters/meesterproef/assets/47858242/d6f39a32-7adf-44ec-b50c-a112413afad1)
 
@@ -42,9 +42,11 @@ De kleuren werkte niet lekker met het logo en de branding van De Man met de Hame
 
 ![Group 5](https://github.com/lynnwolters/meesterproef/assets/47858242/37fdc1f0-3385-4617-afb7-676e64e8822b)
 
-Dit is uiteindelijk het kleurenpalet waarmee verder gingen omdat we het goed bij zijn uitstraling vonden passen (80s, theatraal). De opdrachtgever vond de kleuren uiteindelijk niks maar dat hebben in de code alleen veranderd. 
+Dit is uiteindelijk het kleurenpalet waarmee verder gingen omdat we het goed bij zijn uitstraling vonden passen (80s, theatraal). De opdrachtgever vond de kleuren uiteindelijk niks maar dat hebben in de code alleen veranderd.
 
 ![Loading screen](https://github.com/lynnwolters/meesterproef/assets/47858242/bcf57f22-a9dd-469a-bdb6-16ba34d8994a)
+
+![Group 6-min](https://github.com/lynnwolters/meesterproef/assets/47858242/1ca1ee09-f2c6-48aa-a783-d94ae319bf05)
 
 
 
