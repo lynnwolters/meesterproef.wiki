@@ -1,6 +1,6 @@
 # CSS 3D transforms
 
-Na geprobeerd te hebben de 3D kamer te simuleren met transform:skew (zie hieronder) kwamen we tot de conclusie dat dit niet werkte zoals we wilden in combinatie met transities en het toevoegen van andere elementen.
+Na geprobeerd te hebben de 3D kamer te simuleren met transform:skew (zie hieronder) kwam de conclusie dat dit niet goed werkte in combinatie met de gewenste transities en het toevoegen van andere elementen.
 
 <img width="1440" alt="Scherm­afbeelding 2024-06-18 om 14 38 29" src="https://github.com/lynnwolters/meesterproef/assets/94062754/3ba4fc5a-98e2-4271-b32b-155f7d884c5f">
 
@@ -129,4 +129,4 @@ Hierna is het de bedoeling dat alle losse 'planes' gepositioneerd worden d.m.v. 
 
 ```
 
-Hierna is er een kubus opgebouwd waar we de gebruiker in plaatsen, waardoor er een 3D omgeving wordt gesimuleerd in het platte medium dat CSS is.
+Hierna is er een kubus opgebouwd waar de gebruiker in wordt geplaatst, waardoor er een 3D omgeving wordt gesimuleerd in het platte CSS.
