@@ -42,6 +42,12 @@ De kleuren werkte niet lekker met het logo en de branding van De Man met de Hame
 
 ![Group 5](https://github.com/lynnwolters/meesterproef/assets/47858242/37fdc1f0-3385-4617-afb7-676e64e8822b)
 
+Dit is uiteindelijk het kleurenpalet waarmee verder gingen omdat we het goed bij zijn uitstraling vonden passen (80s, theatraal). De opdrachtgever vond de kleuren uiteindelijk niks maar dat hebben in de code alleen veranderd. 
+
+![Loading screen](https://github.com/lynnwolters/meesterproef/assets/47858242/bcf57f22-a9dd-469a-bdb6-16ba34d8994a)
+
+
+
 
 
 
