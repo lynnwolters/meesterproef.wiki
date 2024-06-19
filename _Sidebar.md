@@ -8,8 +8,8 @@
 
 ## Ontwerp
 - [📝 Schetsen](https://github.com/lynnwolters/meesterproef/wiki/schetsen)
-- [🌟 Eerste Ideeën](https://github.com/lynnwolters/meesterproef/wiki/eerste-ideeen)
-- [🖼️ Officiële Design](https://github.com/lynnwolters/meesterproef/wiki/officiele-design)
+- [🌟 Eerste Ideeën](https://github.com/lynnwolters/meesterproef/wiki/eerste-ideeën)
+- [🖼️ Officiële Design](https://github.com/lynnwolters/meesterproef/wiki/officiële-design)
 - [🔮 Animaties](https://github.com/lynnwolters/meesterproef/wiki/animaties)
 - [🪫 Laatste aanpassingen](https://github.com/lynnwolters/meesterproef/wiki/laatste-aanpassingen)
 
