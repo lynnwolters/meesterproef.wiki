@@ -20,11 +20,11 @@ Het idee was een soort loading screen die de 'show' zou aankondigen waarna je da
 
 ## Tweede brainstorm
 
-Tijdens deze brainstorm hadden we inmiddels ook de informatie verkregen de dat opdrachtgever het heel gaaf zou vinden als de backstage van een theater in de website naar voren kwam. Vooral de mix tussen het moderne en oude theater leek hem heel gaaf. In combinatie met dat de coach zei dat het allemaal wat meer moderner kon kwam het volgende ontwerp tot stand:
+Tijdens deze brainstorm hadden we inmiddels ook de informatie verkregen dat de opdrachtgever het heel gaaf zou vinden als de backstage van een theater in de website naar voren kwam. Vooral de mix tussen het moderne en oude theater leek hem heel gaaf. In combinatie met dat de coach zei dat het allemaal wat meer moderner kon kwam het volgende ontwerp tot stand:
 
 ![design-2](https://github.com/lynnwolters/meesterproef/assets/47858242/e0246b1b-233e-4379-9179-ff411f3bc423)
 
-Ook bij dit ontwerp kregen wij veel feedback. Vasilis vond de creativiteit en de gekkigheid van De Man met de Hamer in dit ontwerp missen, waar wij het heel erg mee eens waren en De Man met de Hamer was zelf niet zo'n fan van het de ultra moderne 3D ruimte. Wel vond hij de truss (waar de platen aan hangen) en het scrollen erg gaaf. Hij gaf als feedback om een mix tussen 2D en 3D te maken. Dus daar zijn we mee aan de slag gegaan!
+Ook bij dit ontwerp kregen wij veel feedback. Vasilis vond de creativiteit en de gekkigheid van De Man met de Hamer in dit ontwerp missen, waar wij het heel erg mee eens waren en De Man met de Hamer was zelf niet zo'n fan van de ultra moderne 3D ruimte. Wel vond hij de truss (waar de platen aan hangen) en het scrollen erg gaaf. Hij gaf als feedback om een mix tussen 2D en 3D te maken. Dus daar zijn we mee aan de slag gegaan!
 
 ## Derde brainstorm
 
@@ -36,13 +36,13 @@ Toen we Maarten een mix tussen 2D en 3D hoorden zeggen kwam deze plaat tot stand
 
 ![design-3](https://github.com/lynnwolters/meesterproef/assets/47858242/d6f39a32-7adf-44ec-b50c-a112413afad1)
 
-Vervolgens is het design wat meer uitgewerkt, de deur klapt dicht, de wanden transformeren naar een kamer en er schuift een truss met borden in (de portfolio items), het is de bedoeling dat als je scrollt dat dee borden dan een beetje heen en weer gaan en we hadden twee soorten scrolls ontworpen zodat Maarten kon kiezen.
+Vervolgens is het design wat meer uitgewerkt, de deur klapt dicht, de wanden transformeren naar een kamer en er schuift een truss met borden in (de portfolio items), het is de bedoeling dat als je scrollt dat de borden dan een beetje heen en weer gaan en we hadden twee soorten scrolls ontworpen zodat Maarten kon kiezen.
 
 De kleuren werkte niet lekker met het logo en de branding van De Man met de Hamer. Ook daarvoor hadden we een paar nieuwe kleurenopties ontworpen:
 
 ![Group 5](https://github.com/lynnwolters/meesterproef/assets/47858242/37fdc1f0-3385-4617-afb7-676e64e8822b)
 
-Dit is uiteindelijk het kleurenpalet waarmee verder gingen omdat we het goed bij zijn uitstraling vonden passen (80s, theatraal). De opdrachtgever vond de kleuren uiteindelijk niks maar dat hebben in de code alleen veranderd.
+Dit is uiteindelijk het kleurenpalet waarmee we verder gingen omdat we het goed bij zijn uitstraling vonden passen (80s, theatraal). De opdrachtgever vond de kleuren uiteindelijk niks maar dat hebben we in de code alleen veranderd.
 
 ![Loading screen](https://github.com/lynnwolters/meesterproef/assets/47858242/bcf57f22-a9dd-469a-bdb6-16ba34d8994a)
 
