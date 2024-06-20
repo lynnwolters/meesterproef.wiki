@@ -48,7 +48,9 @@ Dit is uiteindelijk het kleurenpalet waarmee we verder gingen omdat we het goed 
 
 ![Group 6-min](https://github.com/lynnwolters/meesterproef/assets/47858242/1ca1ee09-f2c6-48aa-a783-d94ae319bf05)
 
+## Waarom past dit ontwerp goed bij De Man met De Hamer?
 
+Het ontwerp viel als een puzzel in elkaar en past perfect bij het unieke en gekke karakter van De Man met de Hamer. Het onverwachte zit 'm in het theater dat in en uit elkaar valt, en het heeft zelfs de achterkant van een theater, wat hij graag wilde. De oude stijl die hij in zijn studio heeft, is er ook in verwerkt, samen met een toffe mix van digitaal en analoog. Uiteindelijk was hij er zelf ook blij mee. Hij wilde alleen nog wat kleuren aanpassen en hier en daar wat texturen toevoegen, zodat het nog meer op een theater lijkt.
 
 
 
