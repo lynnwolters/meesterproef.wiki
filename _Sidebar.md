@@ -8,7 +8,6 @@
 
 ## Ontwerp
 - [📝 Schetsen](https://github.com/lynnwolters/meesterproef/wiki/schetsen)
-- [🌟 Eerste Ideeën](https://github.com/lynnwolters/meesterproef/wiki/eerste-ideeën)
 - [🖼️ Officiële Design](https://github.com/lynnwolters/meesterproef/wiki/officiële-design)
 - [🪫 Laatste aanpassingen](https://github.com/lynnwolters/meesterproef/wiki/laatste-aanpassingen)
 
